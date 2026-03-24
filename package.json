@@ -1,0 +1,41 @@
+{
+  "name": "crev",
+  "version": "0.1.0",
+  "description": "Anvil 기반 코드 검토/개선 CLI — 코드베이스를 분해하고 fresh context에서 전문 에이전트가 리뷰",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "crev": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "claude-code",
+    "code-review",
+    "ai-review",
+    "forge",
+    "anvil"
+  ],
+  "author": "sangrokjung",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.0.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
